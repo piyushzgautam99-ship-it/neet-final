@@ -1,0 +1,15 @@
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+frontend/dist/
+deploy-ready/node_modules/
+deploy-ready/public/
+*.zip
+.vercel/
+.render/
+.DS_Store
+Thumbs.db
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
